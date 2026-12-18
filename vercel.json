@@ -1,1 +1,11 @@
-
+{
+    "version": 2,
+    "name": "warung",
+    "cleanUrls": true,
+    "rewrites": [
+        {
+            "source": "/(.*)",
+            "destination": "/index.html"
+        }
+    ]
+}
